@@ -13,3 +13,5 @@ Development stages used for this app:
 * Transfer data between pages. There are a few ways to do this. 
             `<a [routerLink]="['element']" [queryParams]='{id: element.id, hero_name:element.hero_name, name: element.first_name, lname:element.last_name, age:element.age, image:element.picture}'>More Details...</a>`
 * For testing or learning purposes you can use [github JSON](https://my-json-server.typicode.com/typicode/demo) to generate JSON for your app. Just clone it and change the db file to the JSON you need.
+
+[https://shkats.github.io/ng-mininsta/](https://shkats.github.io/ng-mininsta/)
